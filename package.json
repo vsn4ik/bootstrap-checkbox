@@ -33,6 +33,6 @@
     "@babel/cli": "8.0.4",
     "@babel/core": "8.0.1",
     "@babel/preset-env": "8.0.2",
-    "terser": "5.50.0"
+    "terser": "5.51.3"
   }
 }
